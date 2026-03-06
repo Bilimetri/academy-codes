@@ -25,7 +25,7 @@ Full license text: [https://creativecommons.org/licenses/by-nc-nd/4.0/](https://
 
 ## Contact
 
-- 📺 YouTube: [youtube.com/@Bilimetri](https://www.youtube.com/@Bilimetri)
+- 📺 YouTube: [youtube.com/@BilimetriAkademi](https://www.youtube.com/@BilimetriAkademi)
 - 💻 Code by: [Çınar Civan](https://cinarcivan.com)
 
 ---
@@ -59,5 +59,5 @@ Lisansın tam metni: [https://creativecommons.org/licenses/by-nc-nd/4.0/](https:
 
 ## İletişim
 
-- 📺 YouTube: [youtube.com/@Bilimetri](https://www.youtube.com/@Bilimetri)
+- 📺 YouTube: [youtube.com/@BilimetriAkademi](https://www.youtube.com/@BilimetriAkademi)
 - 💻 Kodlayan: [Çınar Civan](https://cinarcivan.com)
